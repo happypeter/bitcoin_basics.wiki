@@ -1,0 +1,1 @@
+Welcome to the bitcoin_basics wiki!
