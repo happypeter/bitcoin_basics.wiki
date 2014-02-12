@@ -1,1 +1,1 @@
-Welcome to the bitcoin_basics wiki!
+how bitcoin works underthehood: https://www.youtube.com/watch?v=Lx9zgZCMqXE
