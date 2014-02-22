@@ -9,4 +9,5 @@ how bitcoin works underthehood: https://www.youtube.com/watch?v=Lx9zgZCMqXE
 ### 比特币实操课程
 
 - [[002-获取比特币的几种方式]]
-- [[比特币钱包 blockchain.info]]
+- [[003-在交易所购买比特币]]
+- [[004-比特币钱包 blockchain.info]]
