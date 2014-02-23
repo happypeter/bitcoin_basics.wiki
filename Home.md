@@ -12,4 +12,3 @@ how bitcoin works underthehood: https://www.youtube.com/watch?v=Lx9zgZCMqXE
 - [[003-在交易所购买比特币]]
 - [[004-比特币钱包 blockchain.info]]
 - [[005-谷歌身份验证器]]
-- [[006-如何设置一个安全的密码]]
