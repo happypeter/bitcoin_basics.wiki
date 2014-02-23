@@ -13,3 +13,4 @@ how bitcoin works underthehood: https://www.youtube.com/watch?v=Lx9zgZCMqXE
 - [[004-比特币钱包 blockchain.info]]
 - [[005-谷歌身份验证器]]
 - [[007-bitcoin-qt]]
+- [[纸钱包]]
