@@ -10,6 +10,7 @@ how bitcoin works underthehood: https://www.youtube.com/watch?v=Lx9zgZCMqXE
 
 - [[002-获取比特币的几种方式]]
 - [[003-在交易所购买比特币]]
+- [[003-什么是钱包]]
 - [[004-在线钱包 blockchain.info]]
 - [[005-谷歌身份验证器]]
 - [[007-bitcoin-qt]]
