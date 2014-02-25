@@ -1,6 +1,3 @@
-how bitcoin works underthehood: https://www.youtube.com/watch?v=Lx9zgZCMqXE
-
-
 ### 比特币理论课程
 
 - [[000-比特币的前世今生]]
