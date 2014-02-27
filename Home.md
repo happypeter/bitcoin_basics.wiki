@@ -9,7 +9,7 @@
 - [[003-什么是钱包]]
 - [[004-在交易所购买比特币]]
 - [[005-在线钱包-blockchain.info-part1]]
-- [[005-在线钱包-blockchain.info-part2]]
+- [[006-在线钱包-blockchain.info-part2]]
 - [[谷歌身份验证器]]
 - [[bitcoin-qt]]
 - [[纸钱包]]
