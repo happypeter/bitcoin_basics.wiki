@@ -10,6 +10,7 @@
 - [[004-在交易所购买比特币]]
 - [[005-在线钱包-blockchain.info-part1]]
 - [[006-在线钱包-blockchain.info-part2]]
+- [[007-在线钱包-blockchain.info-part3]]
 - [[谷歌身份验证器]]
 - [[bitcoin-qt]]
 - [[纸钱包]]
