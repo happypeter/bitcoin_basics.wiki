@@ -7,3 +7,5 @@
 
 网上的一些视频：
   - http://v.youku.com/v_show/id_XNjc0ODE5OTc2.html
+
+- 最清楚的比特币价格历史：https://coinbase.com/charts
