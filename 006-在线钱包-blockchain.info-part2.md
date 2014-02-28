@@ -23,4 +23,4 @@
 
 - 关于到账时间
   - huobi -> blockchain  大概一个半小时
-  - blockchain -> coinbase 需要完成六次确认，大概一个小时时间
+  - blockchain -> coinbase 需要完成六次确认，大概一个小时时间，然后现在还是 pending... 可能还要等一会儿
