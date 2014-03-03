@@ -1,9 +1,12 @@
 - blcchn 并没有在服务器上存储我们的 prvkey，存的是加密的。
-
+  - 在 `import/export` 标签下面可以看到加密的 private key，服务器上存的就是这个
+  - 但是也可以 `export unencrypted` 可见必须要用你自己的账号登陆之后才能看到，一切都发生在你自己的笔记本上面
+ 
 - 安全
   - 注册之后要开启 google authenticator
       - 使用 google authenticator 的原因是短信发送交易码其实是很容易被截获的
   - 二级密码（转账密码）需要设置
+
 
 - 在线钱包只是个钱包，你不会一次把一万块钱放进自己的钱包吧
   - 在线应用虽然有他天然的脆弱性，但是比起我们满是 autorun 的 windows
