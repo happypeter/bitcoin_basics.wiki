@@ -4,6 +4,7 @@
  
 - 安全
   - 注册之后要开启 google authenticator
+    - account settings -> passwords
   - 二级密码（转账密码）需要设置
     - account settings -> passwords
 
