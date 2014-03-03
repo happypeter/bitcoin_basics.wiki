@@ -7,6 +7,7 @@
       - 使用 google authenticator 的原因是短信发送交易码其实是很容易被截获的
   - 二级密码（转账密码）需要设置
 
+- 很多人都在用这个，所以如果有系统漏洞会被及时的发现的： https://blockchain.info/charts/my-wallet-n-users
 
 - 在线钱包只是个钱包，你不会一次把一万块钱放进自己的钱包吧
   - 在线应用虽然有他天然的脆弱性，但是比起我们满是 autorun 的 windows
