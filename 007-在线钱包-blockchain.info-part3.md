@@ -20,3 +20,8 @@
 - 不足
   - 在线钱包只是个钱包，你不会一次把一万块钱放进自己的钱包吧
   - 长期持有，我会介绍纸钱包
+
+---
+revision notes:
+
+https://github.com/happypeter/bitcoin_basics/issues/12
