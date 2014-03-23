@@ -11,7 +11,7 @@
 - [[005-在线钱包-blockchain.info-part1]]
 - [[006-在线钱包-blockchain.info-part2]]
 - [[007-在线钱包-blockchain.info-part3]]
+- [[008-纸钱包]]
 - [[谷歌身份验证器]]
 - [[bitcoin-qt]]
-- [[纸钱包]]
 - [[tmp]]
