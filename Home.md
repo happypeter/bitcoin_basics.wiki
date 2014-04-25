@@ -20,5 +20,6 @@
 - [[谷歌身份验证器]]
 - [[离线签名]]
 - [[bitcoin-qt]]
+- [[hash]]
 - [[Merkle-tree]]
 - [[tmp]]
