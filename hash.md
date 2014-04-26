@@ -8,6 +8,11 @@
 - 比特币一书
   - p059
     - 一个可靠的哈希算法要满足三个条件
+      - 给定一条信息 M 很容易算出它的哈希值 X = F(M)
+      - 根据 X 不能算出 M
+      - 很难找出两条不同的信息，拥有相同的哈希值
+
+ ![](http://peterpic.qiniudn.com/hash_dish.jpg)
 
 - http://en.wikipedia.org/wiki/Fingerprint_(computing)
   - Fingerprint functions may be seen as high-performance hash functions used to uniquely identify substantial blocks of data where cryptographic hash functions may be unnecessary. 
