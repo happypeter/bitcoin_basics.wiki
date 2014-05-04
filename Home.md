@@ -17,8 +17,12 @@
 - [[011-币付宝-为什么要使用]]
 - [[012-币付宝-资金转入]]
 - [[013-币付宝-付款给他人]]
+
+### 后续文字材料都搬家了
+- http://happypeter.github.io/bitcoin_basics/book/
+
+
 - [[谷歌身份验证器]]
 - [[离线签名]]
 - [[bitcoin-qt]]
-- [[Merkle-tree]]
 - [[tmp]]
