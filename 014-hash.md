@@ -1,0 +1,1 @@
+v1 中没有 cover https://www.khanacademy.org/economics-finance-domain/core-finance/money-and-banking/bitcoin/v/bitcoin-cryptographic-hash-function 的所有内容
