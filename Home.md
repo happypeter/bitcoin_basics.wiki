@@ -22,6 +22,9 @@
 - http://happypeter.github.io/bitcoin_basics/book/
 
 
+
+### 新的内容或老内容的改变资料
+- [[014-hash]]
 - [[谷歌身份验证器]]
 - [[离线签名]]
 - [[bitcoin-qt]]
